@@ -1,0 +1,37 @@
+current directory: /mnt/c/Users/jlbra/Downloads/Youtube-main/Youtube-main/vendor/bundle/ruby/3.2.0/gems/puma-5.6.6/ext/puma_http11
+/home/jlbra/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+checking for BIO_read() in -lcrypto... yes
+checking for SSL_CTX_new() in -lssl... yes
+checking for openssl/bio.h... yes
+checking for DTLS_method() in openssl/ssl.h... yes
+checking for TLS_server_method() in openssl/ssl.h... yes
+checking for SSL_CTX_set_min_proto_version(NULL, 0) in openssl/ssl.h... yes
+checking for X509_STORE_up_ref()... yes
+checking for SSL_CTX_set_ecdh_auto(NULL, 0) in openssl/ssl.h... yes
+checking for SSL_CTX_set_dh_auto(NULL, 0) in openssl/ssl.h... yes
+checking for SSL_get1_peer_certificate() in openssl/ssl.h... yes
+checking for Random.bytes... yes
+creating Makefile
+
+current directory: /mnt/c/Users/jlbra/Downloads/Youtube-main/Youtube-main/vendor/bundle/ruby/3.2.0/gems/puma-5.6.6/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20250731-73096-kavkhv sitelibdir\=./.gem.20250731-73096-kavkhv clean
+make: Warning: File 'Makefile' has modification time 0.09 s in the future
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /mnt/c/Users/jlbra/Downloads/Youtube-main/Youtube-main/vendor/bundle/ruby/3.2.0/gems/puma-5.6.6/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20250731-73096-kavkhv sitelibdir\=./.gem.20250731-73096-kavkhv
+make: Warning: File 'Makefile' has modification time 0.054 s in the future
+compiling http11_parser.c
+compiling mini_ssl.c
+compiling puma_http11.c
+linking shared-object puma/puma_http11.so
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /mnt/c/Users/jlbra/Downloads/Youtube-main/Youtube-main/vendor/bundle/ruby/3.2.0/gems/puma-5.6.6/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20250731-73096-kavkhv sitelibdir\=./.gem.20250731-73096-kavkhv install
+make: Warning: File 'puma_http11.so' has modification time 0.28 s in the future
+/usr/bin/install -c -m 0755 puma_http11.so ./.gem.20250731-73096-kavkhv/puma
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /mnt/c/Users/jlbra/Downloads/Youtube-main/Youtube-main/vendor/bundle/ruby/3.2.0/gems/puma-5.6.6/ext/puma_http11
+make DESTDIR\= sitearchdir\=./.gem.20250731-73096-kavkhv sitelibdir\=./.gem.20250731-73096-kavkhv clean
